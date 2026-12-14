@@ -413,3 +413,58 @@ html[data-theme="dark"] .notes { border-left-color: var(--color-indigo); }
   color: #fffdf7; background: var(--color-accent); border-radius: 999px;
   padding: 2px 9px; margin-left: 9px; vertical-align: 2px; white-space: nowrap;
 }
+/* ============================================
+   ダークモード：KSチャンネルのサムネ／新刊と同じ「黒 × ライム」
+   （ライトモードは従来どおり、生成り・明朝の暮しの手帖トーン）
+   ============================================ */
+html[data-theme="dark"] {
+  --color-bg: #000000;
+  --color-bg-alt: #0c0c0c;
+  --color-paper: #111111;
+  --color-ink: #f2f2f2;
+  --color-ink-light: #a3a3a3;
+  --color-accent: #d9f541;      /* ライム */
+  --color-accent-soft: #ecff8a;
+  --color-indigo: #d9f541;      /* リンクもライムに */
+  --color-line: #2a2a2a;
+}
+
+/* 見出しは、サムネと同じ太いゴシックに */
+html[data-theme="dark"] .hero h1,
+html[data-theme="dark"] .page-head h1,
+html[data-theme="dark"] .sec-title,
+html[data-theme="dark"] .article h2,
+html[data-theme="dark"] .card h3,
+html[data-theme="dark"] .feature-main h3 {
+  font-family: "Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","BIZ UDPGothic","Noto Sans JP",sans-serif;
+  font-weight: 900; letter-spacing: .04em;
+}
+
+/* ヘッダー・フッター */
+html[data-theme="dark"] header.site { background: rgba(0,0,0,.88); border-bottom-color: #222; }
+html[data-theme="dark"] footer.site { background: #0a0a0a; border-top: 3px solid #d9f541; }
+html[data-theme="dark"] .sns a { color: #e6e6e6; border-bottom-color: #555; }
+
+/* ライムを地に使う部品は、文字を黒に */
+html[data-theme="dark"] .btn,
+html[data-theme="dark"] .btn.accent { background: #d9f541; color: #000; font-weight: 700; }
+html[data-theme="dark"] .btn:hover,
+html[data-theme="dark"] .btn.accent:hover { background: #fff; color: #000; }
+html[data-theme="dark"] .mail-form button { background: #d9f541; color: #000; font-weight: 700; }
+html[data-theme="dark"] .mail-form button:hover { background: #fff; }
+html[data-theme="dark"] .mail-form input { background: #111; color: #f2f2f2; border-color: #333; }
+html[data-theme="dark"] .feature-main .badge,
+html[data-theme="dark"] .new-badge { color: #000; font-weight: 700; }
+html[data-theme="dark"] .feature-main:hover .more { color: #000; }
+
+/* 連載小説の大きなカード（藍のグラデーション）→ 黒地にライムの縁 */
+html[data-theme="dark"] .feature-main { background: #0f0f0f; border: 1px solid #2a2a2a; }
+html[data-theme="dark"] .feature-main .kicker { color: #a3a3a3; }
+html[data-theme="dark"] .card { background: #0f0f0f; border-color: #2a2a2a; }
+
+/* 一覧のホバー */
+html[data-theme="dark"] .index-list a:hover { background: #111; color: #d9f541; }
+html[data-theme="dark"] .index-list a:hover::after { color: #d9f541; }
+
+/* 水彩の絵は、黒の中に額装したように */
+html[data-theme="dark"] .hero-illust img { filter: none; box-shadow: 0 0 0 1px #2a2a2a; }
