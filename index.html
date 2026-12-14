@@ -113,6 +113,41 @@
     .oyagaku-band.top .free{ font-size:.78rem; padding:.24rem .8rem; }
     .oyagaku-band.top .more{ margin-top:.9rem; padding:.6rem 1.3rem; font-size:.88rem; }
   }
+
+  /* 管野淳一 × セカンドライフ（YouTubeサムネと同じ黒×ライム） */
+  .kanno-band{ position:relative; overflow:hidden; background:#000; color:#fff;
+    padding:clamp(2.8rem,6vw,4.4rem) 1.25rem clamp(2.2rem,5vw,3.2rem);
+    font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","BIZ UDPGothic","Noto Sans JP",sans-serif; }
+  .kanno-band .kb-in{ position:relative; max-width:1040px; margin:0 auto; display:flex; align-items:center; gap:clamp(2.4rem,6vw,4.4rem); }
+  .kanno-band .kb-photo{ flex:none; width:min(380px,40%); position:relative; }
+  .kanno-band .kb-photo::before{ content:""; position:absolute; left:50%; top:50%; width:112%; aspect-ratio:1/1; transform:translate(-50%,-50%);
+    border:3px solid #d9f541; border-radius:50%; pointer-events:none; }
+  .kanno-band .kb-photo img{ position:relative; width:100%; height:auto; display:block; border-radius:50%; }
+  .kanno-band .kb-tx{ flex:1; min-width:0; }
+  .kanno-band .kb-kicker{ display:inline-block; margin:0; background:#d9f541; color:#000; font-weight:900;
+    font-size:.85rem; letter-spacing:.22em; padding:.35rem .9rem; border-radius:3px; }
+  .kanno-band .kb-title{ margin:.9rem 0 0; padding:0; border:0; color:#d9f541; font-family:inherit; font-weight:900;
+    font-size:clamp(2rem,4.6vw,3.2rem); line-height:1.25; letter-spacing:.02em; text-align:left; }
+  .kanno-band .kb-title::after{ display:none; }
+  .kanno-band .kb-quote{ margin:1.2rem 0 0; color:#fff; font-weight:800; font-size:clamp(1rem,2.2vw,1.2rem); line-height:1.8; }
+  .kanno-band .kb-words{ list-style:none; margin:1.1rem 0 0; padding:0; }
+  .kanno-band .kb-words li{ position:relative; padding-left:1.2em; margin:.35rem 0; color:#e6e6e6; font-weight:700; font-size:.98rem; line-height:1.7; }
+  .kanno-band .kb-words li::before{ content:""; position:absolute; left:0; top:.65em; width:.55em; height:.55em; background:#d9f541; border-radius:50%; }
+  .kanno-band .kb-name{ margin:1.4rem 0 0; color:#bdbdbd; font-size:.85rem; letter-spacing:.03em; }
+  .kanno-band .kb-name b{ color:#fff; font-size:1.2rem; font-weight:900; margin-right:.7rem; }
+  .kanno-band .kb-src{ display:inline-block; margin-top:.9rem; color:#d9f541; font-weight:700; font-size:.88rem; text-decoration:none;
+    border-bottom:1px solid rgba(217,245,65,.5); padding-bottom:.1rem; }
+  .kanno-band .kb-src:hover{ border-bottom-color:#d9f541; }
+  .kanno-band .kb-strip{ position:relative; max-width:1040px; margin:clamp(2.2rem,4vw,3rem) auto 0; background:#d9f541; color:#000;
+    font-weight:900; text-align:center; padding:.8rem 1rem; font-size:clamp(.95rem,2.3vw,1.2rem); letter-spacing:.04em; line-height:1.5; }
+  @media (max-width:760px){
+    .kanno-band .kb-in{ flex-direction:column; }
+    .kanno-band .kb-photo{ width:min(280px,72%); margin-top:1rem; }
+    .kanno-band .kb-tx{ text-align:center; }
+    .kanno-band .kb-title{ text-align:center; }
+    .kanno-band .kb-words{ display:inline-block; text-align:left; }
+    .kanno-band .kb-name b{ display:block; margin:0 0 .2rem; }
+  }
 </style>
 </head>
 <body>
@@ -158,6 +193,27 @@
     <img src="assets/logo.jpg" alt="教育研究所ARCSロゴ">
     <span>一般社団法人 教育研究所ARCS</span>
   </div>
+</div>
+
+<div class="kanno-band" id="kanno">
+  <div class="kb-in">
+    <div class="kb-photo">
+      <img src="assets/kanno_2026.jpg" alt="管野淳一（教育研究所ARCS 代表理事）" width="900" height="900" loading="lazy">
+    </div>
+    <div class="kb-tx">
+      <p class="kb-kicker">セカンドライフ</p>
+      <h2 class="kb-title">第二の人生へ、<br>新しい扉を。</h2>
+      <p class="kb-quote">「四十代、五十代は、そろそろ第二の人生に向かって、新しい扉を開ける時期なんですね。」</p>
+      <ul class="kb-words">
+        <li>「親が生き生きしていたら、それは必ず子どもに伝わります。」</li>
+        <li>「昨日と今日は、つながっていないんです。」</li>
+        <li>「年齢は関係ありません。」</li>
+      </ul>
+      <p class="kb-name"><b>管野淳一</b>教育研究所ARCS 代表理事　｜　教育の現場に立って45年</p>
+      <a class="kb-src" href="news/2026-12-14-book.html">新刊『子どもは、勝手に学び始める』第七章より（2027年刊行予定）→</a>
+    </div>
+  </div>
+  <p class="kb-strip">子どもに勉強してほしいなら、まずあなたが勉強してください。</p>
 </div>
 
 
